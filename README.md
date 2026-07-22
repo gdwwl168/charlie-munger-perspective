@@ -32,6 +32,16 @@ npx skills add gdwwl168/charlie-munger-perspective
 - "用charlie-munger视角帮我分析这个问题"
 - "用charlie-munger的框架看这件事"
 
+## 五把刀速查
+
+- 🌊 迷茫了喊**老子**——告诉你删
+- 🔥 被打击了喊**东坡**——帮你转化
+- 💰 要赚钱了喊**纳瓦尔**——帮你找杠杆
+- 🧠 做决策了喊**芒格**——帮你逆向排雷
+- 🚀 觉得不可能了喊**马斯克**——帮你拆墙
+
+五把刀，随时抽。
+
 ## 关于
 
 这五把刀——老子、苏轼、纳瓦尔、芒格、马斯克——都来自 [God Skill](https://github.com/fattly/god-skill)。
